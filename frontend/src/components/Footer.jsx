@@ -199,9 +199,7 @@ const Footer = () => {
               </div>
             </form>
 
-            <p className="text-xs text-gray-600 mt-3">
-              No spam. Unsubscribe anytime.
-            </p>
+     
           </div>
         </div>
 
@@ -213,9 +211,9 @@ const Footer = () => {
             </p>
 
             <p className="text-sm text-gray-600">
-              Built with{" "}
+               Copyright 2025 ©{" "}
               <span className="text-gray-400 font-medium">
-                MERN Stack
+                BlogNova - All Right Reserved.
               </span>
             </p>
 

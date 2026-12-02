@@ -95,7 +95,7 @@ function WriteBlog() {
 
       <form onSubmit={handleSubmit} className="space-y-6">
         <div>
-          <label className="block font-medium mb-2">Title *</label>
+          <label className="block font-medium mb-2">Title </label>
           <input
             name="title"
             value={form.title}
