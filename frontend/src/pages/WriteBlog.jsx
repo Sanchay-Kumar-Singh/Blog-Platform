@@ -165,7 +165,7 @@ function WriteBlog() {
         </div>
 
         <div>
-          <label className="block font-medium mb-2">Content *</label>
+          <label className="block font-medium mb-2">Content </label>
           <textarea
             name="content"
             value={form.content}
